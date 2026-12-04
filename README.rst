@@ -2,6 +2,10 @@
 Kent
 ====
 
+> [!NOTE]
+> 2026-12-04: DEPRECATED. Kent is no longer maintained. There will be no future
+> releases including for security issues.
+
 Kent is a service for debugging and integration testing Sentry.
 
 :Code:          https://github.com/mozilla-services/kent/
