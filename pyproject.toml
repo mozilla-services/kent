@@ -1,7 +1,7 @@
 [project]
 name = "kent"
 description = "Fake Sentry service for debugging and integration tests"
-version = "2.2.0"
+version = "2.3.0"
 readme = "README.rst"
 keywords = ["sentry", "integration service", "test"]
 authors = [{name = "Will Kahn-Greene"}]
@@ -9,7 +9,7 @@ license = "MPL-2.0"
 requires-python = ">=3.10"
 dependencies = ["flask>3"]
 classifiers = [
-    "Development Status :: 5 - Production/Stable",
+    "Development Status :: 7 - Inactive",
     "Intended Audience :: Developers",
     "Natural Language :: English",
     "Programming Language :: Python :: 3 :: Only",
